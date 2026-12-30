@@ -228,9 +228,9 @@ I am also a **Research Intern** at the Institute of Engineering & Management (IE
 | **[codesphere-agemc](https://github.com/codesphere-agemc/codesphere-agemc)** | ![Stars](https://img.shields.io/github/stars/codesphere-agemc/codesphere-agemc?style=flat-square&color=yellow) | ![Commits](https://img.shields.io/badge/commits-186-orange?style=flat-square) |
 | **[passon_ride](https://github.com/arnab9957/passon_ride)** | ![Stars](https://img.shields.io/github/stars/arnab9957/passon_ride?style=flat-square&color=yellow) | ![Commits](https://img.shields.io/badge/commits-173-orange?style=flat-square) |
 | **[RAG-ISRO](https://github.com/arnab9957/RAG-ISRO)** | ![Stars](https://img.shields.io/github/stars/arnab9957/RAG-ISRO?style=flat-square&color=yellow) | ![Commits](https://img.shields.io/badge/commits-68-orange?style=flat-square) |
-| **[sales-call-manager](https://github.com/Body-Care/sales-call-manager)** | ![Stars](https://img.shields.io/github/stars/Body-Care/sales-call-manager?style=flat-square&color=yellow) | ![Commits](https://img.shields.io/badge/commits-56-orange?style=flat-square) |
 | **[Bill_Management](https://github.com/arnab9957/Bill_Management)** | ![Stars](https://img.shields.io/github/stars/arnab9957/Bill_Management?style=flat-square&color=yellow) | ![Commits](https://img.shields.io/badge/commits-47-orange?style=flat-square) |
 | **[realtime-work-detection](https://github.com/arnab9957/realtime-work-detection)** | ![Stars](https://img.shields.io/github/stars/arnab9957/realtime-work-detection?style=flat-square&color=yellow) | ![Commits](https://img.shields.io/badge/commits-36-orange?style=flat-square) |
+| **[C-programming](https://github.com/SovanAI/C-programming)** | ![Stars](https://img.shields.io/github/stars/SovanAI/C-programming?style=flat-square&color=yellow) | ![Commits](https://img.shields.io/badge/commits-18-orange?style=flat-square) |
 
 </div>
 <!-- END_SECTION:top-repos -->
